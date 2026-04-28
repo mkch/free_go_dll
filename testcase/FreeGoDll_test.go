@@ -1,4 +1,4 @@
-package threadwin_test
+package free_go_dll
 
 import (
 	"bytes"
@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-func TestKillModuleOSThreadsDll(t *testing.T) {
+func TestFreeGoDll(t *testing.T) {
 	defer os.RemoveAll("testdata/out")
 	cmd := exec.Command("go", "build", "-buildmode=c-shared", "-o", "out/mylib.dll", "dll.go")
 	cmd.Dir = "testdata"
