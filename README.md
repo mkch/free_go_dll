@@ -31,11 +31,11 @@ HMODULE h = LoadLibraryA("mylib.dll");
 FOnUnload onUnload = (FOnUnload)GetProcAddress(h, "OnUnload");
 
 if (onUnload != NULL) {
-	onUnload();
+    onUnload();
 }
 
 if (!FreeGoDll(h)) {
-	// error handling
+    // error handling
 }
 ```
 
@@ -54,8 +54,3 @@ if (!FreeGoDll(h)) {
 ```powershell
 go test -v
 ```
-
-## 许可
-
-见 `LICENSE`。
-
